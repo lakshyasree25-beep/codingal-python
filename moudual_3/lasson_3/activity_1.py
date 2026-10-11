@@ -4,9 +4,15 @@ def calculate_change(price,paid):
 #Step 2: Set the snack price and print a greeting showing the price and the accepted coin values.
 print("=====Welcom to snack food=====")
 chips=5
-
+skittles=3
+Pringles=100
+Goldfish_crackers=10
+Chex_Mix=12
 #Step 3: Start a while True loop that keeps asking for coins, using continue to reject any coin that isn't 1, 5, 10, or 25.
-
+while True:
+    coin= int(input("insert coins:1/5/10/25"))
+    if coin!=1 and coin!= 10 and coin!= 25 and coin!= 5:
+        continue 
 ##Step 4: Add every valid coin to a running total and print how much has been inserted so far.
 
 #Step 5: Use break to stop the loop the moment the total reaches or passes the snack price.
