@@ -1,0 +1,25 @@
+valid = False
+
+while not valid:
+    try:
+        bill = float(input("Enter the bill amount: "))
+        dis = float(input("Enter the discount percent: "))
+        people = int(input("Enter the number of people: "))
+
+        amount = bill * dis / 100
+        final = bill - amount
+        each = final / people
+
+    except ValueError:
+        print("Please type numbers only.")
+
+    except ZeroDivisionError:
+        print("The number of people cannot be 0.")
+
+    else:
+        print("Final bill:", final)
+        print("Each person pays:", each)
+        valid = True
+
+    finally:
+        print("Attempt finished.")
