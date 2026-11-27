@@ -14,10 +14,9 @@ total=calculate_total()
 def calculate_change(total, amount_paid):
   return amount_paid - total
 #Step 6: Define and call thank_you_message() to return a personalized closing line.
-def thank_you(name):
-  print("Thank you",name)  
+  print("Thank you")  
 #Step 7: Print the final lemonade stand receipt with every calculated value.
-print("===== LEMONADE STAND RECEIPT =====")
+  print("===== LEMONADE STAND RECEIPT =====")
 print("Total:", total())
-print("Change:", calculate_change((total(), input("Amount paid:")))
-print("Thank you", name)
+print("Change:", calculate_change((total), input("Amount paid:")))
+print("Thank you")
